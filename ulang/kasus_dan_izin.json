@@ -1,0 +1,112 @@
+{
+  "v2": {
+    "contoh": {
+      "asli_1": {
+        "omzet": 100000,
+        "pembayaran": 100000,
+        "biaya": 60000,
+        "laba": 40000,
+        "selisih": 0,
+        "cocok": 1,
+        "periksa_duplikasi": false
+      },
+      "rekonstruksi_2_tanpa_fee": {
+        "omzet": 100000,
+        "pembayaran": 98000,
+        "biaya": 60000,
+        "laba": 40000,
+        "selisih": 2000,
+        "cocok": 0,
+        "periksa_duplikasi": false
+      },
+      "rekonstruksi_2_dengan_fee": {
+        "omzet": 100000,
+        "pembayaran": 98000,
+        "biaya": 62000,
+        "laba": 38000,
+        "selisih": 2000,
+        "cocok": 0,
+        "periksa_duplikasi": false
+      },
+      "dari_kode_3": {
+        "omzet": 200000,
+        "pembayaran": 100000,
+        "biaya": 0,
+        "laba": 200000,
+        "selisih": 100000,
+        "cocok": 0,
+        "periksa_duplikasi": false
+      },
+      "dari_kode_4": {
+        "omzet": 150000,
+        "pembayaran": 150000,
+        "biaya": 0,
+        "laba": 150000,
+        "selisih": 0,
+        "cocok": 1,
+        "periksa_duplikasi": false
+      }
+    },
+    "izin_tiruan": {
+      "penerima_kosong_ditolak": true,
+      "simpan": "ACTIVE",
+      "cabut": "REVOKED",
+      "dua_entri_audit_ditemukan": true
+    }
+  },
+  "v21": {
+    "contoh": {
+      "asli_1": {
+        "omzet": 100000,
+        "pembayaran": 100000,
+        "biaya": 60000,
+        "laba": 40000,
+        "selisih": 0,
+        "cocok": 1,
+        "periksa_duplikasi": false
+      },
+      "rekonstruksi_2_tanpa_fee": {
+        "omzet": 100000,
+        "pembayaran": 98000,
+        "biaya": 60000,
+        "laba": 40000,
+        "selisih": 2000,
+        "cocok": 0,
+        "periksa_duplikasi": false
+      },
+      "rekonstruksi_2_dengan_fee": {
+        "omzet": 100000,
+        "pembayaran": 98000,
+        "biaya": 62000,
+        "laba": 38000,
+        "selisih": 2000,
+        "cocok": 0,
+        "periksa_duplikasi": false
+      },
+      "dari_kode_3": {
+        "omzet": 200000,
+        "pembayaran": 100000,
+        "biaya": 0,
+        "laba": 200000,
+        "selisih": 100000,
+        "cocok": 0,
+        "periksa_duplikasi": true
+      },
+      "dari_kode_4": {
+        "omzet": 150000,
+        "pembayaran": 150000,
+        "biaya": 0,
+        "laba": 150000,
+        "selisih": 0,
+        "cocok": 0,
+        "periksa_duplikasi": true
+      }
+    },
+    "izin_tiruan": {
+      "penerima_kosong_ditolak": true,
+      "simpan": "ACTIVE",
+      "cabut": "REVOKED",
+      "dua_entri_audit_ditemukan": true
+    }
+  }
+}

@@ -1,0 +1,5 @@
+metode,TP,FN,FP,TN,ditandai,presisi_persen,sensitivitas_persen,alarm_palsu_dari_sah_persen
+templat,14,9,0,17,14,100.0,60.87,0.0
+v2,14,9,0,17,14,100.0,60.87,0.0
+v21,19,4,4,13,23,82.61,82.61,23.53
+templat_plus,19,4,4,13,23,82.61,82.61,23.53
