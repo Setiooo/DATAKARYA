@@ -1,0 +1,4 @@
+skenario,kanal_jual_1,kanal_jual_2,referensi_sah,baris,alarm_palsu_v21,alarm_palsu_templat_tambahan
+satu_kanal,60,0,60,120,0,0
+satu_berbeda,59,1,60,120,60,60
+dua_kanal,30,30,60,120,60,60

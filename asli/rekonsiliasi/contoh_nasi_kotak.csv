@@ -1,0 +1,4 @@
+id,date,channel,type,reference,amount,note
+"S1","2026-12-03","POS","SALE","K01","100000",""
+"P1","2026-12-03","QRIS","PAYMENT","K01","100000",""
+"C1","2026-12-03","Manual","COGS","B01","60000",""
