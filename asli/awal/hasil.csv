@@ -1,0 +1,41 @@
+ref,kasus,perlu_diperiksa,templat,v2,v21,templat_plus
+K01,Salinan jual,1,1,1,1,1
+K02,Salinan jual,1,1,1,1,1
+K03,Salinan jual,1,1,1,1,1
+K04,Salinan jual,1,1,1,1,1
+K05,Salinan jual,1,1,1,1,1
+K06,Salinan pasangan,1,0,0,1,1
+K07,Salinan pasangan,1,0,0,1,1
+K08,Salinan pasangan,1,0,0,1,1
+K09,Salinan pasangan,1,0,0,1,1
+K10,Salinan pasangan,1,0,0,1,1
+K11,Neto sebagai pembayaran,1,1,1,1,1
+K12,Neto sebagai pembayaran,1,1,1,1,1
+K13,Neto sebagai pembayaran,1,1,1,1,1
+K14,Neto sebagai pembayaran,1,1,1,1,1
+K15,Neto sebagai pembayaran,1,1,1,1,1
+K16,Tukar sama,1,0,0,0,0
+K17,Tukar sama,1,0,0,0,0
+K18,Tukar sama,1,0,0,0,0
+K19,Tukar sama,1,0,0,0,0
+K20,Tukar beda,1,1,1,1,1
+K21,Tukar beda,1,1,1,1,1
+K22,Tukar beda,1,1,1,1,1
+K23,Tukar beda,1,1,1,1,1
+K24,Sah identik lintas kanal,0,0,0,1,1
+K25,Sah identik lintas kanal,0,0,0,1,1
+K26,Sah identik lintas kanal,0,0,0,1,1
+K27,Sah identik lintas kanal,0,0,0,1,1
+K28,Sah biasa,0,0,0,0,0
+K29,Sah biasa,0,0,0,0,0
+K30,Sah biasa,0,0,0,0,0
+K31,Sah biasa,0,0,0,0,0
+K32,Sah biasa,0,0,0,0,0
+K33,Sah biasa,0,0,0,0,0
+K34,Sah biasa,0,0,0,0,0
+K35,Sah biasa,0,0,0,0,0
+K36,Sah biasa,0,0,0,0,0
+K37,Sah biasa,0,0,0,0,0
+K38,Sah biasa,0,0,0,0,0
+K39,Sah biasa,0,0,0,0,0
+K40,Sah biasa,0,0,0,0,0

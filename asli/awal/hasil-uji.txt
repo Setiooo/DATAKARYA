@@ -1,0 +1,9 @@
+3 TN,FP,FN,TP [ 17, 0, 9, 14 ]
+4 TN,FP,FN,TP [ 17, 0, 9, 14 ]
+5 TN,FP,FN,TP [ 13, 4, 4, 19 ]
+6 TN,FP,FN,TP [ 13, 4, 4, 19 ]
+Pendapatan acuan, v2, v21 1616000 1871000 1871000
+Kasus 3 0 { sale: 200000, pay: 100000, check: true } 200000
+Kasus 4 1 0 { sale: 150000, pay: 150000, check: true }
+v2 OK. Penyimpanan dan dua identitas ditiru di memori. 100 baris, satu dibatalkan, 99 aktif dipulihkan.
+v21 OK. Penyimpanan dan dua identitas ditiru di memori. 100 baris, satu dibatalkan, 99 aktif dipulihkan.

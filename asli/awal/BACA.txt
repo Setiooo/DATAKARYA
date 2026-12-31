@@ -1,0 +1,8 @@
+DATAKARYA | Bukti pengujian lokal
+Semua data rekaan. Buka hasil.csv untuk membaca 40 keputusan. Angka 1 berarti referensi memerlukan pemeriksaan, angka 0 berarti tidak ditandai. Bandingkan setiap metode dengan kolom perlu_diperiksa. Nama K01 dan seterusnya dipakai kembali dalam set terpisah dari contoh nasi kotak.
+ 
+Jalankan node uji.cjs dari komputer dengan Node.js 20 atau lebih baru untuk membuat ulang transaksi100.csv dan hasil.csv. Tidak memerlukan akun atau pustaka eksternal. TN = benar dibiarkan, FP = salah ditandai, FN = luput, TP = benar ditandai. Kedua templat adalah model aturan lembar kerja yang dihitung terpisah dengan JavaScript. Tidak ada pengujian pengguna atau pencatatan waktu. Aturan dasar membandingkan jumlah SALE dan PAYMENT per referensi. Aturan tambahan menandai lebih dari satu SALE per referensi atau SALE bertanggal dan bernilai sama di kanal berbeda. FEE tidak ikut dalam pembandingan pembayaran bruto. Pilih penanda untuk pemeriksaan manual. Tidak ada koreksi otomatis.
+
+Jalankan node alur.cjs setelah uji.cjs untuk mencoba fungsi server pada penyimpanan tiruan dua identitas. Registrasi, penyimpanan, impor ulang, konflik, pembatalan dan pemulihan baris aktif diuji di memori. Susunan berkas ekspor dan penyaringan baris aktif ditiru mengikuti antarmuka. Hasil ini tidak membuktikan otorisasi, isolasi akun Google sungguhan atau keberhasilan penyimpanan di Google Drive.
+ 
+v2 berisi kode acuan. v21 memuat revisi lokal pada Index.html yang menambahkan peringatan duplikasi di menu Rekonsiliasi. Versi ini belum dipasang pada tautan Google. Jangan unggah data nyata. Keberhasilan deteksi pada data yang dirancang untuk menguji aturan tertentu bukan estimasi akurasi di luar skenario ini.
